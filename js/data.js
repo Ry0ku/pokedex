@@ -126,8 +126,8 @@ function formatHeight(decimeters) {
  * @returns {string}
  */
 function formatWeight(hectograms) {
-  const kilos = (hectograms / 10).toFixed(1); // "9.0"
-  return `${kilos.replace('.', ',')} kg`;    // "9,0 kg"
+  const kilos = (hectograms / 10).toFixed(1);
+  return `${kilos.replace('.', ',')} kg`;  
 }
 
 /**
